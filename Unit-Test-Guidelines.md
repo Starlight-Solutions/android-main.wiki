@@ -1,7 +1,7 @@
 ### Source Code Separation
    - Keep test classes separate from the main source code.
-	For logic related test, place them in the "app\src\test\java\com\example\sleep_application" (test) directory.
-	For UI interaction behaviour test, place them in the "app\src\androidTest\java\com\example\sleep_application" (androidTest) directory.
+	- For logic related test, place them in the "app\src\test\java\com\example\sleep_application" (test) directory.
+	- For UI interaction behaviour test, place them in the "app\src\androidTest\java\com\example\sleep_application" (androidTest) directory.
    - This separation ensures that test code doesn't accidentally run in the production environment.
 
 ### Package Naming Convention
