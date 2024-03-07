@@ -1,9 +1,9 @@
 ## Requirements
 * Have the requirements been met?
-##Code Formatting
+## Code Formatting
 * Is the code formatted correctly?
 * Unecessary whitespace removed?
-##Best Practices
+## Best Practices
 * Follow Single Responsibility principle?
 * Are different errors handled correctly?
 * Are errors and warnings logged?
@@ -14,7 +14,7 @@
 * Is the code easy to read?
 * Is the code not repeated (DRY Principle)?
 * Is the code method/class not too long?
-##Performance
+## Performance
 * Is the code performance acceptable?
 ## Architecture
 * Is it secure/free from risk?
